@@ -39,6 +39,7 @@ function HomePage() {
             <br></br>
             <div className='contact-info'>
             Call Us
+            <a href='tel:+19545991471'>(954) 599 - 1471</a>  
             <a href='tel:+19548731553'>(954) 873 - 1553</a>
             <br></br>
             Email Us
